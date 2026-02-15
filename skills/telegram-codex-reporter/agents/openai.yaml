@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram Codex Reporter"
+  short_description: "Send Codex plan and result updates to Telegram chats."
+  default_prompt: "Use this skill to post Codex execution updates (plan and final result) to Telegram."
